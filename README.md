@@ -18,13 +18,6 @@ Aplicación web desarrollada con Vue.js que muestra una colección de Pokémon c
 * Temática Halloween con Pokémon fantasma y oscuros
 * Interfaz moderna con efectos hover y transiciones suaves
 
-## 🔧 Funcionalidades Implementadas
-1. **Carrusel Responsive:** Navegación fluida entre Pokémon
-2. **Diseño Temático:** Colores y estilo acorde a Halloween
-3. **Efectos Visuales:** Transiciones y hover effects
-4. **Scroll Interno:** Descripciones largas con scroll
-5. **Responsive Design:** Adaptable a dispositivos móviles y contenedores flexibles, con imágenes optimizadas
-
 ## Requerimientos
 - Utilizar Vue y sus directivas
 - Crear una estructura Vue y sus componentes
@@ -104,6 +97,13 @@ src/
 - **Bootstrap 5** - Estilos y componentes UI
 - **Vite** - Tooling de desarrollo
 - **Composition API** - `<script setup>`
+
+## 🔧 Funcionalidades Implementadas
+1. **Carrusel Responsive:** Navegación fluida entre Pokémon
+2. **Diseño Temático:** Colores y estilo acorde a Halloween
+3. **Efectos Visuales:** Transiciones y hover effects
+4. **Scroll Interno:** Descripciones largas con scroll
+5. **Responsive Design:** Adaptable a dispositivos móviles y contenedores flexibles, con imágenes optimizadas
 
 #### Creado por:
 <div align= center>
