@@ -1,0 +1,15 @@
+body {
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#app {
+  min-height: 100vh;
+  background-color: rgb(95,81,106);
+  background-image: url('https://static.vecteezy.com/system/resources/previews/014/022/431/non_2x/ghost-pokemon-pattern-free-vector.jpg');
+  background-size: 400px 400px;
+  background-attachment: fixed;
+  background-position:center;
+  background-repeat: repeat;
+}
